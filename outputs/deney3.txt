@@ -1,0 +1,92 @@
+    7.914 ms | C1 | kilit aldı | A | 0
+    7.935 ms | C2 | kilit aldı | B | 0
+   12.301 ms | C2 | ikinci kilidi bekliyor | A | 0
+   16.909 ms | C1 | ikinci kilidi bekliyor | B | 0
+  108.672 ms | DEADLOCK | C1 <-> C2
+ 1011.657 ms | MONITOR | bloke=9
+ 2013.265 ms | MONITOR | bloke=9
+ 3014.307 ms | MONITOR | bloke=9
+ 4015.824 ms | MONITOR | bloke=9
+ 5018.637 ms | MONITOR | bloke=9
+ 6019.701 ms | MONITOR | bloke=9
+ 7020.668 ms | MONITOR | bloke=9
+ 8053.783 ms | MONITOR | bloke=9
+ 9055.736 ms | MONITOR | bloke=9
+10061.804 ms | MONITOR | bloke=9
+11066.946 ms | MONITOR | bloke=9
+12069.264 ms | MONITOR | bloke=9
+13070.201 ms | MONITOR | bloke=9
+14073.508 ms | MONITOR | bloke=9
+15074.749 ms | MONITOR | bloke=9
+16089.433 ms | MONITOR | bloke=9
+17092.730 ms | MONITOR | bloke=9
+18094.358 ms | MONITOR | bloke=9
+19095.597 ms | MONITOR | bloke=9
+20097.687 ms | MONITOR | bloke=9
+21099.035 ms | MONITOR | bloke=9
+22101.603 ms | MONITOR | bloke=9
+23102.500 ms | MONITOR | bloke=9
+24105.586 ms | MONITOR | bloke=9
+25112.459 ms | MONITOR | bloke=9
+26137.810 ms | MONITOR | bloke=9
+27139.459 ms | MONITOR | bloke=9
+28142.789 ms | MONITOR | bloke=9
+29143.983 ms | MONITOR | bloke=9
+30145.341 ms | MONITOR | bloke=9
+31148.951 ms | MONITOR | bloke=9
+32149.880 ms | MONITOR | bloke=9
+33151.096 ms | MONITOR | bloke=9
+34152.080 ms | MONITOR | bloke=9
+35153.094 ms | MONITOR | bloke=9
+36156.327 ms | MONITOR | bloke=9
+37157.253 ms | MONITOR | bloke=9
+38159.464 ms | MONITOR | bloke=9
+39160.590 ms | MONITOR | bloke=9
+40162.179 ms | MONITOR | bloke=9
+41163.108 ms | MONITOR | bloke=9
+42164.193 ms | MONITOR | bloke=9
+43165.374 ms | MONITOR | bloke=9
+44166.464 ms | MONITOR | bloke=9
+45169.700 ms | MONITOR | bloke=9
+46170.771 ms | MONITOR | bloke=9
+47171.800 ms | MONITOR | bloke=9
+48173.127 ms | MONITOR | bloke=9
+49174.008 ms | MONITOR | bloke=9
+50175.023 ms | MONITOR | bloke=9
+51192.316 ms | MONITOR | bloke=9
+52193.563 ms | MONITOR | bloke=9
+53194.646 ms | MONITOR | bloke=9
+54196.088 ms | MONITOR | bloke=9
+55219.811 ms | MONITOR | bloke=9
+56221.667 ms | MONITOR | bloke=9
+57222.586 ms | MONITOR | bloke=9
+58262.080 ms | MONITOR | bloke=9
+59263.820 ms | MONITOR | bloke=9
+60067.248 ms | C2 | kilit bıraktı | B | 0
+60067.817 ms | C4 | kilit aldı | B | 0
+60067.820 ms | C4 | kilit bıraktı | B | 0
+60067.893 ms | P4 | kilit aldı | B | 0
+60067.896 ms | P4 | kilit bıraktı | B | 0
+60068.334 ms | P3 | kilit aldı | B | 0
+60068.338 ms | P3 | kilit bıraktı | B | 0
+60075.264 ms | C1 | kilit bıraktı | A | 0
+60075.636 ms | C3 | kilit aldı | A | 0
+60075.639 ms | C3 | kilit bıraktı | A | 0
+60075.714 ms | C5 | kilit aldı | A | 0
+60075.717 ms | C5 | kilit bıraktı | A | 0
+60075.786 ms | P1 | kilit aldı | A | 0
+60075.789 ms | P1 | kilit bıraktı | A | 0
+60075.875 ms | P2 | kilit aldı | A | 0
+60075.877 ms | P2 | kilit bıraktı | A | 0
+THREAD P1 produced=0 consumed=0 wait_ms=60063.567 waits=1
+THREAD P2 produced=0 consumed=0 wait_ms=60063.588 waits=1
+THREAD P3 produced=0 consumed=0 wait_ms=60051.415 waits=1
+THREAD P4 produced=0 consumed=0 wait_ms=60055.679 waits=1
+THREAD C1 produced=0 consumed=0 wait_ms=60058.357 waits=2
+THREAD C2 produced=0 consumed=0 wait_ms=60054.947 waits=2
+THREAD C3 produced=0 consumed=0 wait_ms=60067.693 waits=1
+THREAD C4 produced=0 consumed=0 wait_ms=60059.861 waits=1
+THREAD C5 produced=0 consumed=0 wait_ms=60067.731 waits=1
+SUMMARY elapsed=60.076 produced=0 consumed=0 throughput=0.000 avg_wait_ms=49140.258 blocked_ms=540542.838 deadlocks=1
+BUFFER A count=0 capacity=5
+BUFFER B count=0 capacity=5

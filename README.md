@@ -1,5 +1,7 @@
 # İşletim Sistemleri Dönem Projesi
 
+GitHub: https://github.com/tuanaacar/ETH
+
 Üretici-tüketici problemi, sınırlı tamponlar ve kilitlenme tespiti.
 
 ## Derleme ve çalıştırma
